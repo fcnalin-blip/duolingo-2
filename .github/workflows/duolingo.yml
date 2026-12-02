@@ -2,7 +2,8 @@ name: Learn Duolingo
 
 on:
   schedule:
-    - cron: '0 9,22 * * *'
+  # - cron: '0 9,22 * * *'
+    - cron: '0 0,1 * * *'
   workflow_dispatch:
     inputs:
       lessons:
